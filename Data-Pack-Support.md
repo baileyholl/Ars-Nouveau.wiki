@@ -45,6 +45,10 @@ The Enchanting Apparatus supports up to 8 items placed on the pedestals, plus th
 Attributes:
 
 type - MUST be "ars_nouveau:enchanting_apparatus".
+
+
 reagent - The item ID placed in the apparatus.
+
 output - The resulting item.
+
 item_1, item_2 ... item_8 - The items in the pedestals. You may exclude any number of these, on the condition that numbered items are contiguous. I.E., item_1, item_2, item_3 is a valid list of items, but item_1, item_2, item_4 will result in item_4 being ignored.
