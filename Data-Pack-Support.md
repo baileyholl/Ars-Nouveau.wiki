@@ -40,7 +40,7 @@ Attributes:
 type - MUST be "ars_nouveau:enchanting_apparatus".
 
 
-reagent - The item ID placed in the apparatus.
+reagent - The item ID or tag placed in the apparatus.
 
 output - The resulting item.
 
