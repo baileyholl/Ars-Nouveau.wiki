@@ -29,16 +29,9 @@ The Enchanting Apparatus supports up to 8 items placed on the pedestals, plus th
 ```json
 {
   "type": "ars_nouveau:enchanting_apparatus",
-  "reagent": "minecraft:stick",
+  "reagent": [{"item":"minecraft:stick"}],
   "output": "minecraft:ender_pearl",
-  "item_1": "minecraft:stick",
-  "item_2": "minecraft:stick",
-  "item_3": "minecraft:stick",
-  "item_4": "minecraft:stick",
-  "item_5": "minecraft:stick",
-  "item_6": "minecraft:stick",
-  "item_7": "minecraft:stick",
-  "item_8": "minecraft:stick"
+  "item_1": [{"tag": "minecraft:logs"}]
 }
 ```
 
@@ -51,4 +44,6 @@ reagent - The item ID placed in the apparatus.
 
 output - The resulting item.
 
-item_1, item_2 ... item_8 - The items in the pedestals. You may exclude any number of these, on the condition that numbered items are contiguous. I.E., item_1, item_2, item_3 is a valid list of items, but item_1, item_2, item_4 will result in item_4 being ignored.
+item_1, item_2 ... item_8 - The ingredients in the pedestals. You may exclude any number of these, on the condition that numbered items are contiguous. I.E., item_1, item_2, item_3 is a valid list of items, but item_1, item_2, item_4 will result in item_4 being ignored.
+
+Pedestal items accept item or tags, just like vanilla recipes. For more information on these, consult the vanilla wiki on Item and Tags as they relate to datapacks: https://minecraft.gamepedia.com/Java_Edition_data_value#Items https://minecraft.gamepedia.com/Tag#Item_Tags
