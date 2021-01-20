@@ -29,9 +29,30 @@ The Enchanting Apparatus supports up to 8 items placed on the pedestals, plus th
 ```json
 {
   "type": "ars_nouveau:enchanting_apparatus",
-  "reagent": [{"item":"minecraft:stick"}],
-  "output": "minecraft:ender_pearl",
-  "item_1": [{"tag": "minecraft:logs"}]
+  "item_1": [
+    {
+      "item": "ars_nouveau:mana_gem_block"
+    }
+  ],
+  "item_2": [
+    {
+      "item": "ars_nouveau:mana_gem_block"
+    }
+  ],
+  "item_3": [
+    {
+      "item": "ars_nouveau:glyph_amplify"
+    }
+  ],
+  "reagent": [
+    {
+      "item": "minecraft:arrow"
+    }
+  ],
+  "output": {
+    "item": "ars_nouveau:amplify_arrow",
+    "count": 32
+  }
 }
 ```
 
